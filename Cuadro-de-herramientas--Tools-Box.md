@@ -6,7 +6,7 @@
 
 
 ## **CheckBox:**
-### En: The Windows Forms CheckBox control indicates whether a particular condition is on or off. It is commonly used to present a Yes/No or True/False selection to the user. You can use check box controls in groups to display multiple choices from which the user can select one or more. It is similar to the RadioButton control, but any number of grouped CheckBox controls may be selected.
+### En:### The Windows Forms CheckBox control indicates whether a particular condition is on or off. It is commonly used to present a Yes/No or True/False selection to the user. You can use check box controls in groups to display multiple choices from which the user can select one or more. It is similar to the RadioButton control, but any number of grouped CheckBox controls may be selected.
 ### Es: El control CheckBox de Windows Forms indica si una condición particular está activada o desactivada. Se suele utilizar para presentar al usuario una selección Sí/No o Verdadero/Falso. Puede utilizar los controles CheckBox en grupos para mostrar múltiples opciones de las que el usuario puede seleccionar una o más. Es similar al control RadioButton, pero se puede seleccionar cualquier número de controles CheckBox agrupados.
 
  
