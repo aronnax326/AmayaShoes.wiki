@@ -4,7 +4,7 @@
 **En:** The Windows Forms Button control allows the user to click it to perform an action. The Button control can display both text and images. When the button is clicked, it looks as if it is being pushed in and released.
 **Es:** El control Button de Windows Forms permite al usuario hacer clic en él para realizar una acción. El control Button puede mostrar tanto texto como imágenes. Cuando se hace clic en el botón, parece que se empuja y se suelta.
 
-![](https://drive.google.com/file/d/1Nj2x5xVETynzwVJg09VOSsdEDM88mS-H/view?usp=sharing)
+![](https://ibb.co/44KMPVK)
 
 ## **CheckBox:**
 **En:** The Windows Forms CheckBox control indicates whether a particular condition is on or off. It is commonly used to present a Yes/No or True/False selection to the user. You can use check box controls in groups to display multiple choices from which the user can select one or more. It is similar to the RadioButton control, but any number of grouped CheckBox controls may be selected.
